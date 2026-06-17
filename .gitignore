@@ -1,0 +1,27 @@
+# Archivos generados por el Sistema Operativo (macOS y Windows)
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+Desktop.ini
+
+# Configuraciones locales de Editores de Código / IDEs
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Archivos de registro (Logs)
+*.log
+npm-debug.log*
+
+# Dependencias (útil si más adelante integras Node.js al proyecto)
+node_modules/
+
+# Archivos comprimidos (evita subir respaldos pesados accidentalmente)
+*.zip
+*.tar.gz
+*.rar
